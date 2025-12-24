@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random User App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Random User Generator</h1>
+      <p class="subtitle">Click the button to generate a random user</p>
+
+      <button id="generateBtn" onclick="generateUser()">Generate User</button>
+
+      <div id="loading" class="loading" style="display: none">
+        <div class="spinner"></div>
+        <p>Loading data...</p>
+      </div>
+
+      <div id="error" class="error" style="display: none"></div>
+
+      <div id="content" style="display: none">
+        <!-- User card -->
+        <div class="card">
+          <h2>User Information</h2>
+          <div class="user-info">
+            <img id="userPhoto" src="" alt="Фото" />
+            <div class="user-details">
+              <p><strong>Name:</strong> <span id="firstName"></span></p>
+              <p><strong>Surname:</strong> <span id="lastName"></span></p>
+              <p><strong>Gender:</strong> <span id="gender"></span></p>
+              <p><strong>Age:</strong> <span id="age"></span> years</p>
+              <p><strong>Date of Birth:</strong> <span id="dob"></span></p>
+              <p><strong>City:</strong> <span id="city"></span></p>
+              <p><strong>Country:</strong> <span id="country"></span></p>
+              <p><strong>Address:</strong> <span id="address"></span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Country card -->
+        <div class="card">
+          <h2>Country Information</h2>
+          <div class="country-info">
+            <img id="flag" src="" alt="Флаг" style="display: none" />
+            <div class="country-details">
+              <p><strong>Country:</strong> <span id="countryName"></span></p>
+              <p><strong>Capital:</strong> <span id="capital"></span></p>
+              <p><strong>Languages:</strong> <span id="languages"></span></p>
+              <p><strong>Currency:</strong> <span id="currency"></span></p>
+            </div>
+          </div>
+
+          <!-- Exchange rates -->
+          <div id="ratesSection" style="display: none">
+            <h3>Exchange rates</h3>
+            <div class="rates">
+              <div class="rate-box">
+                <p>To the US Dollar (USD)</p>
+                <p id="rateUSD" class="rate-value"></p>
+              </div>
+              <div class="rate-box">
+                <p>To the Tenge (KZT)</p>
+                <p id="rateKZT" class="rate-value"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- News -->
+        <div id="newsSection" class="card" style="display: none">
+          <h2>News from <span id="newsCountry"></span></h2>
+          <div id="newsList"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
